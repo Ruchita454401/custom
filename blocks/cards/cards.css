@@ -1,3 +1,15 @@
+.cards-block-icon {
+  margin-bottom: 16px;
+  line-height: 0;
+}
+
+.cards-block-icon img {
+  max-width: 120px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .cards > ul {
   list-style: none;
   margin: 0;
