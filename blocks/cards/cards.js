@@ -2,6 +2,14 @@ import { createOptimizedPicture } from '../../scripts/aem.js';
 import { moveInstrumentation } from '../../scripts/scripts.js';
 
 export default function decorate(block) {
+  const iconWrap = document.createElement('div');
+  iconWrap.className = 'cards-block-icon';
+  const icon = document.createElement('img');
+  icon.src = `${window.hlx.codeBasePath}/blocks/cards/image/card-icon.png`;
+  icon.alt = 'Credit card';
+  icon.loading = 'lazy';
+  iconWrap.append(icon);
+
   /* change to ul, li */
   const ul = document.createElement('ul');
   [...block.children].forEach((row) => {
@@ -23,6 +31,10 @@ export default function decorate(block) {
   block.replaceChildren(ul);
 =======
   block.textContent = '';
+<<<<<<< HEAD
   block.append(ul);
 >>>>>>> 0d3548e (Initial commit)
+=======
+  block.append(iconWrap, ul);
+>>>>>>> c3067c0 (feat(cards): add block icon image and render above card grid)
 }
